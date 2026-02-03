@@ -1,0 +1,15 @@
+[project]
+name = "meinfletprojekt"
+version = "1.0.0"
+
+dependencies = [
+    "flet",
+    "requests",
+    "tinydb",
+    "pillow",
+    "flet-map"
+]
+
+[tool.flet]
+module-name = "app.main"
+source-packages = ["app"]

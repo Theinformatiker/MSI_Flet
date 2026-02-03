@@ -1,0 +1,1 @@
+mongodb+srv://vk:<db_password>@cluster0.cq4bt.mongodb.net/?appName=Cluster0

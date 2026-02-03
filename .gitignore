@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+env/
+.anaconda/
+
+# Build / Flet
+build/
+dist/
+site-packages/
+*.spec
+
+
+build/
+*.apk
+
+# Flet cache / assets
+.flet/
+web/
+assets/.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+.env
